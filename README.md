@@ -18,25 +18,20 @@
 
 <p><strong>Programming Languages</strong><br>
   <img src="https://img.shields.io/badge/Shell-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white" alt="Shell">
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?logo=c%2B%2B&logoColor=white&style=flat-square" alt="C++">
   <img src="https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white&style=flat-square" alt="Go">
   <img src="https://img.shields.io/badge/Rust-CC4729?logo=rust&logoColor=white&style=flat-square" alt="Rust">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black&style=flat-square" alt="JavaScript">
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/Perl-39457E?logo=perl&logoColor=white&style=flat-square" alt="Perl">
   <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&style=flat-square" alt="Python">
-  <img src="https://img.shields.io/badge/Ruby-CC342D?logo=ruby&logoColor=white&style=flat-square" alt="Ruby">
 </p>
 
 <p><strong>Development Tools/Environments</strong><br>
   <img src="https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white&style=flat-square" alt="Node.js">
   <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white&style=flat-square" alt="Docker">
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white&style=flat-square" alt="Kubernetes">
   <img src="https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black&style=flat-square" alt="Linux">
   <img src="https://img.shields.io/badge/Hyper--V-0078D4?logo=microsoft&logoColor=white&style=flat-square" alt="Hyper-V">
   <img src="https://img.shields.io/badge/Proxmox%20VE-E57000?logo=proxmox&logoColor=white&style=flat-square" alt="Proxmox VE">
   <img src="https://img.shields.io/badge/VMware%20ESXi-607078?logo=vmware&logoColor=white&style=flat-square" alt="ESXi">
-  <img src="https://img.shields.io/badge/Arduino-00979D?logo=arduino&logoColor=white&style=flat-square" alt="Arduino">
 </p>
 
 <p><strong>Frontend Technologies</strong><br>
