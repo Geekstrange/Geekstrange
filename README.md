@@ -5,8 +5,8 @@
 </div>
 
 <!-- 每日诗词诗句区域 -->
-<h1 align="center">独立雕栏，谁怜枉度华年。</h1>
-<h3 align="center">—— 王沂孙《高阳台·残萼梅酸》</h3>
+<h1 align="center">寒沙四面平，飞雪千里惊。</h1>
+<h3 align="center">—— 范云《效古诗》</h3>
 <!-- GitHub统计卡片 -->
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Geekstrange&show_icons=true&theme=github_dark" height="160">
