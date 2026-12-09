@@ -5,8 +5,8 @@
 </div>
 
 <!-- 每日诗词诗句区域 -->
-<h1 align="center">此生此夜不长好，明月明年何处看。</h1>
-<h3 align="center">—— 苏轼《阳关曲 / 中秋月》</h3>
+<h1 align="center">香炉瀑布遥相望，回崖沓嶂凌苍苍。</h1>
+<h3 align="center">—— 李白《庐山谣寄卢侍御虚舟》</h3>
 <!-- GitHub统计卡片 -->
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Geekstrange&show_icons=true&theme=github_dark" height="160">
