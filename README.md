@@ -5,7 +5,7 @@
 </div>
 
 <!-- 每日诗词诗句区域 -->
-<h1 align="center">香炉瀑布遥相望，回崖沓嶂凌苍苍。</h1>
+<h1 align="center">庐山秀出南斗傍，屏风九叠云锦张。</h1>
 <h3 align="center">—— 李白《庐山谣寄卢侍御虚舟》</h3>
 <!-- GitHub统计卡片 -->
 <div align="center">
