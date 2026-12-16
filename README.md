@@ -5,8 +5,8 @@
 </div>
 
 <!-- 每日诗词诗句区域 -->
-<h1 align="center">木叶纷纷下，东南日烟霜。</h1>
-<h3 align="center">—— 刘昚虚《暮秋扬子江寄孟浩然》</h3>
+<h1 align="center">岁暮锄犁傍空室，呼儿登山收橡实。</h1>
+<h3 align="center">—— 张籍《野老歌 / 山农词》</h3>
 <!-- GitHub统计卡片 -->
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Geekstrange&show_icons=true&theme=github_dark" height="160">
