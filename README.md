@@ -5,8 +5,8 @@
 </div>
 
 <!-- 每日诗词诗句区域 -->
-<h1 align="center">岁暮锄犁傍空室，呼儿登山收橡实。</h1>
-<h3 align="center">—— 张籍《野老歌 / 山农词》</h3>
+<h1 align="center">丛菊两开他日泪，孤舟一系故园心。</h1>
+<h3 align="center">—— 杜甫《秋兴八首·其一》</h3>
 <!-- GitHub统计卡片 -->
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Geekstrange&show_icons=true&theme=github_dark" height="160">
