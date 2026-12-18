@@ -5,8 +5,8 @@
 </div>
 
 <!-- 每日诗词诗句区域 -->
-<h1 align="center">丛菊两开他日泪，孤舟一系故园心。</h1>
-<h3 align="center">—— 杜甫《秋兴八首·其一》</h3>
+<h1 align="center">碧水浩浩云茫茫，美人不来空断肠。</h1>
+<h3 align="center">—— 李白《早春寄王汉阳》</h3>
 <!-- GitHub统计卡片 -->
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Geekstrange&show_icons=true&theme=github_dark" height="160">
