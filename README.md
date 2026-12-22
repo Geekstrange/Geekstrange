@@ -5,8 +5,8 @@
 </div>
 
 <!-- 每日诗词诗句区域 -->
-<h1 align="center">偶应非熊兆，尊为帝者师。</h1>
-<h3 align="center">—— 刘基《题太公钓渭图》</h3>
+<h1 align="center">出师未捷身先死，长使英雄泪满襟。</h1>
+<h3 align="center">—— 杜甫《蜀相》</h3>
 <!-- GitHub统计卡片 -->
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Geekstrange&show_icons=true&theme=github_dark" height="160">
