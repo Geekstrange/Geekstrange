@@ -5,8 +5,8 @@
 </div>
 
 <!-- 每日诗词诗句区域 -->
-<h1 align="center">雪霏霏，风凛凛，玉郎何处狂饮？</h1>
-<h3 align="center">—— 魏承班《满宫花·雪霏霏》</h3>
+<h1 align="center">半烟半雨溪桥畔，渔翁醉着无人唤。</h1>
+<h3 align="center">—— 黄庭坚《菩萨蛮·半烟半雨溪桥畔》</h3>
 <!-- GitHub统计卡片 -->
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Geekstrange&show_icons=true&theme=github_dark" height="160">
